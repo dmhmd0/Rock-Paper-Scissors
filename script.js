@@ -44,7 +44,9 @@ function playGame() {
     playRound(getHumanChoice(), getComputerChoice());
   }
 
-  console.log("Final Result:");
+  console.log("=== Final Result ===");
+  console.log(`Human Score: ${humanScore}`);
+  console.log(`Computer Score: ${computerScore}`);
   if (humanScore === computerScore) {
     console.log("It's a tie!");
   } else if (humanScore > computerScore) {
